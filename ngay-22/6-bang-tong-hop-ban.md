@@ -2,7 +2,7 @@
 
 > Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
 
-- Bàn số: <!-- Điền -->
+- Bàn số: Chưa xác định (sẽ cập nhật)
 - Thành viên và ngành: Đào Hồng Thắng — HR / tuyển dụng; Hoàng Nhật Minh — Y tế / symptom checker / health assistant
 
 ## A · Tổng hợp theo ngành
